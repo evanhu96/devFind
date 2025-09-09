@@ -1,0 +1,16 @@
+{
+    "name": "Evan Hughes",
+    "location": "Pennsylvania, USA",
+    "bio": "Software Engineer with 1+ years of experience building full-stack applications and integrating LLMs. Passionate problem-solver based in Pennsylvania, focused on innovative development solutions.",
+    "avatar": "https://github.com/evanhu96.png",
+    "portfolio": "https://github.com/evanhu96",
+    "skills": [
+        "Full Stack Development",
+        "LLM integration",
+        "Problem Solving"
+    ],
+    "social": {
+        "GitHub": "https://github.com/evanhu96",
+        "LinkedIn": "https://www.linkedin.com/in/evan-hughes-b109b7263/"
+    }
+}
